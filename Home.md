@@ -71,6 +71,6 @@ The username and password is **stored** as a plain text **on the host's computer
 ****The items spawn different for both the host and client!****
 ****Only 1 coop match can be played at once, because it runs on 1 server. If the client dies, he has to wait for the host to create another match!****
 ****If the host dies it kicks out the client as well!****
-This mod isn't perfect so expect some bugs. For help visit the discussions at the original post.
+This mod isn't perfect so expect some bugs. For help visit the [discussions](https://github.com/paulov-t/SIT.Core/discussions) at the original post.
 
 **Enjoy!**
