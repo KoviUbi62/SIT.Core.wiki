@@ -32,7 +32,7 @@ Click “**Yes**”.
 
 2. **[SPT-AKI Server]**([https://dev.sp-tarkov.com/SPT-AKI/Stable-releases/releases](https://dev.sp-tarkov.com/SPT-AKI/Stable-releases/releases))
 **Download the latest release of the SPT-AKI Server** from the [Releases](https://dev.sp-tarkov.com/SPT-AKI/Stable-releases/releases) page.
-Unzip file and **extract contents to SIT_DIR/server**.
+Unzip file and **extract contents to COOP TARKOV/server**.
 ![Képkivágás3](https://github.com/KoviUbi62/SIT.Core/assets/137239366/d780c5a2-7289-4136-85b1-78c222ea81af)
 
 3. **[SIT Server Mod]**([https://github.com/paulov-t/SIT.Aki-Server-Mod](https://github.com/paulov-t/SIT.Aki-Server-Mod))
@@ -46,11 +46,11 @@ Unzip file and **extract contents to COOP TARKOV/server/user/mods**.
 **Skip if your friend is hosting server.**
 **Download [SIT.Aki server mod]**(**[https://github.com/paulov-t/SIT.Aki-Server-Mod](https://github.com/paulov-t/SIT.Aki-Server-Mod)**) and install that as you would install any other mod to AKI Server.**(server/user/mods/)**
 **The folder path to the mod should look like this:**
-**C:\SITCOOP\Server\user\mods\SIT.Aki-Server-Mod-master**
+**C:\COOP TARKOV\Server\user\mods\SIT.Aki-Server-Mod-master**
 **To make sure you dont have extra folders the SIT.Aki-Server-Mod-master should have package.json inside it.**
 **Configure http.json** and **coopconfig.json** to **use Hamachi Ipv4 for both http.json and coopconfig.json ip adresses**.
 **And still dont use 127.0.0.1 or Localhost!**
-Start the Server (As Administator) and go to client install section.
+**Start the Aki.server as administrator then open SIT.Launcher and after typing in the login info press LAUNCH.**
 ****Installing SIT.Launcher and SIT.Core as a client.****
 **Create folder** called "**AkiSupport**" **inside** "**Launcher**" folder.
 **Create folders inside "AkiSupport" so that paths look like this:**
@@ -64,8 +64,9 @@ Start the Server (As Administator) and go to client install section.
 Example: http://100.100.100.100:6969/
 **Input desired username and password, you'll use this every time to log in.**
 The username and password is **stored** as a plain text **on the host's computer**, ****do not use any username / password you use somewhere else**** or do not wish for the host to see!
+**After logging in press LAUNCH, it should start the game.**
 
-**Go to launchers settings and make sure you have "Automatically Install SIT", "Force Install Latest SIT..." and "Automatically Install AKi Support" enabled.**
+****Go to launchers settings and make sure you have "Automatically Install SIT", "Force Install Latest SIT..." and "Automatically Install AKi Support" enabled.****
 
 ****After loading up the game the host has to start playing on a map, after loading in completely the client can join the match after ensuring their items!****
 ****The items spawn different for both the host and client!****
