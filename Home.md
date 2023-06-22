@@ -6,7 +6,7 @@ Throughout the guide, we will refer to **COOP TARKOV as the root directory** for
 
 A server folder for the SPT-AKI **server**.
 A launcher folder for the SIT **Launcher**.
-A **game**folder for the Escape From Tarkov game files.
+A **game** folder for the Escape From Tarkov game files.
 Consider using a tool like [7zip](https://7-zip.org/) or [WinRAR](https://www.win-rar.com/start.html?&L=0) to unzip compressed files.
 ![Képkivágás](https://github.com/KoviUbi62/SIT.Core/assets/137239366/7266b9ff-8dd4-480b-a8a9-524151c1fe92)
 
