@@ -78,8 +78,6 @@ This mod isn't perfect so expect some bugs. For help visit the [discussions](htt
 
 ******Working mods for the best experience:******
 
-[BETTERSPAWNSPLUS](https://hub.sp-tarkov.com/files/file/1002-betterspawnsplus/?highlight=betterspaw)-makes the AI spawn where normal players hang around and randomizes it
-
 [SAIN 2.0](https://hub.sp-tarkov.com/files/file/1062-sain-2-0-solarint-s-ai-modifications-full-ai-combat-system-replacement/)-introduces different player types into the game with AI being able to react to virtually every situation like a real one **(requires a mod called [BigBrain](https://hub.sp-tarkov.com/files/file/1219-bigbrain/#overview))**
 
 [NO BUSH ESP](https://hub.sp-tarkov.com/files/file/903-no-bush-esp/)-makes AI not see trough bushes
