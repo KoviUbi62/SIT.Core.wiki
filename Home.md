@@ -82,7 +82,7 @@ This mod isn't perfect so expect some bugs. For help visit the [discussions](htt
 
 [NO BUSH ESP](https://hub.sp-tarkov.com/files/file/903-no-bush-esp/)-makes AI not see trough bushes
 
-[LUA'S FLEA MARKET PRICE UPDATER](https://hub.sp-tarkov.com/files/file/353-lua-s-flea-market-price-updater/)-updates fleemarket prices to the live one in intervals
+[Item Info](https://hub.sp-tarkov.com/files/file/985-item-info/)-marks all items by value and quest(read the description)
 
 ******IMPORTANT******
 
